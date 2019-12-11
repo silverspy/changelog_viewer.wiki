@@ -31,19 +31,19 @@ de plus l'application ne gere l'utilisation du repertoire (push, pull, fork ...)
 
 ## Exigences
  
-### Disposer d'une application pouvant acceder a tous les commits de n'importe quel repertoire git accessible
+#### Disposer d'une application pouvant acceder a tous les commits de n'importe quel repertoire git accessible
    Pour tous repertoire git accessible l'application doit pouvoir lister l'ensemble des commits ainsi que leur message
 
-### L'application doit pouvoir supporter plusieurs gestionnaire de code
+#### L'application doit pouvoir supporter plusieurs gestionnaire de code
 
 L'application web doit pouvoir fonctionner que l'url du repertoire distant soit sur github ou gitlab
 
-### Le développement de l'application doit se faire a l'aide d'un gestionnnaire de code style git
+#### Le développement de l'application doit se faire a l'aide d'un gestionnnaire de code style git
 
-### L'application doit detecter automatiquement le type de repertoire (github, gitlab)
-### L'application doit pouvoir exporter la liste de commit au format pdf
-### L 'application doit pouvoir etre deployé a l'aide d'une image Docker
-### L'application doit pouvoir permettre de s'identifier au gestionnaire de code
+#### L'application doit detecter automatiquement le type de repertoire (github, gitlab)
+#### L'application doit pouvoir exporter la liste de commit au format pdf
+#### L 'application doit pouvoir etre deployé a l'aide d'une image Docker
+#### L'application doit pouvoir permettre de s'identifier au gestionnaire de code
 
 
 
