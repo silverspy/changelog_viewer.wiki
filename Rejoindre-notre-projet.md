@@ -28,6 +28,7 @@ Dans Visual Studio Code sélectionnez le dossier /src/changelog_viewer puis clic
 La première fois (ou lors de l'ajout de librairies a l’application) exécutez les commandes suivantes :
 
 `npm install`
+
 `npm start`
 
 Les fois suivantes exécutez juste la commande suivante : 
