@@ -38,10 +38,10 @@ de plus l'application ne gere l'utilisation du repertoire (push, pull, fork ...)
 
 L'application web doit pouvoir fonctionner que l'url du repertoire distant soit sur github ou gitlab
 
-###Le développement de l'application doit se faire a l'aide d'un gestionnnaire de code style git
+### Le développement de l'application doit se faire a l'aide d'un gestionnnaire de code style git
 
 ### L'application doit detecter automatiquement le type de repertoire (github, gitlab)
-###L'application doit pouvoir exporter la liste de commit au format pdf
+### L'application doit pouvoir exporter la liste de commit au format pdf
 ### L 'application doit pouvoir etre deployé a l'aide d'une image Docker
 ### L'application doit pouvoir permettre de s'identifier au gestionnaire de code
 
@@ -49,13 +49,13 @@ L'application web doit pouvoir fonctionner que l'url du repertoire distant soit 
 
 
 
-##Specification fonctionnelles de l'application
+## Specification fonctionnelles de l'application
 
 
 Les fonctions de l'application soint les suivantes
-*acceder a la liste des commits pour un repertoire distant
-*detecter automatiquement le type du repertoire distant 
-*exporter la liste au format PDF
+* acceder a la liste des commits pour un repertoire distant
+* detecter automatiquement le type du repertoire distant 
+* exporter la liste au format PDF
 * gerer l'authetification aux gestionnaire de code  pour les repertoires privés
 
 
