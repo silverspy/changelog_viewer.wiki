@@ -1,1 +1,6 @@
-Welcome to the changelog_viewer wiki!
+# Bienvenue sur le wiki de changelog_viewer !
+
+Changelog_viewer est une application web permmetant d'accedder a la liste des commits pour un repertoire distant . 
+Si vous souhaitez en savoir plus visiter les pages suivantes:
+
+* [Documentation des specifications](https://github.com/silverspy/changelog_viewer/wiki/Document-de-specification-technique)
