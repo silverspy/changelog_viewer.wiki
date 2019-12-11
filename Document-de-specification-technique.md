@@ -36,7 +36,7 @@ de plus l'application ne gere l'utilisation du repertoire (push, pull, fork ...)
 
 #### L'application doit pouvoir supporter plusieurs gestionnaire de code
 
-L'application web doit pouvoir fonctionner que l'url du repertoire distant soit sur github ou gitlab
+#### L'application web doit pouvoir fonctionner que l'url du repertoire distant soit sur github ou gitlab
 
 #### Le développement de l'application doit se faire a l'aide d'un gestionnnaire de code style git
 
