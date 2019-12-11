@@ -1,4 +1,4 @@
-# Document de spécification technique détaillées
+# Document de specification technique
 ## Spring application
 
 Rédigé par :
