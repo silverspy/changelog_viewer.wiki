@@ -32,7 +32,8 @@ de plus l'application ne gere l'utilisation du repertoire (push, pull, fork ...)
 ## Exigences
  
 #### Disposer d'une application pouvant acceder a tous les commits de n'importe quel repertoire git accessible
-   Pour tous repertoire git accessible l'application doit pouvoir lister l'ensemble des commits ainsi que leur message
+
+#### Pour tous repertoire git accessible l'application doit pouvoir lister l'ensemble des commits ainsi que leur message
 
 #### L'application doit pouvoir supporter plusieurs gestionnaire de code
 
